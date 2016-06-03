@@ -2,4 +2,5 @@
 
 ## draw_chessboard.py
 
-<img src="chessboard-a4.png">
+Sample output:
+[[https://github.com/simonfojtu/cv-utils/wiki/chessboard-a4.png|alt=chessboard-a4]]
