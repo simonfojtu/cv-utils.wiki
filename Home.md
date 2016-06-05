@@ -3,4 +3,7 @@
 ## draw_chessboard.py
 
 Sample output:
-[[https://github.com/simonfojtu/cv-utils/wiki/chessboard-a4.png|alt=chessboard-a4]]
+
+./draw_chessboard.py -r 4 -c 10 -p3
+
+[[https://github.com/simonfojtu/cv-utils/wiki/chessboard.png|alt=chessboard]]
