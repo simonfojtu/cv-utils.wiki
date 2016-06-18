@@ -1,19 +1,9 @@
 # Computer vision utilities
 
-## draw_chessboard.py
+A collection of more or less useful scripts usable in computer vision related tasks.
 
-OpenCV contains support for easy camera calibration from a known chessboard pattern (and circles pattern as well).
-See tutorial here [[http://opencv-python-tutroals.readthedocs.io/en/latest/py_tutorials/py_calib3d/py_calibration/py_calibration.html]].
-It is also possible to estimate camera pose from image of the calibration pattern.
-This assumes that the whole pattern is visible in the image and that there is only one such pattern.
-This implies one main constraint: the pattern always needs to stay in the field of view of the camera.
-One possibility is to have bigger calibration grid with a way to uniquely determine what part of the grid is currently visible in the image.
-This is where this script comes into play.
-It generates a classic chessboard pattern and draws circles (of inverse colour) into some squares of the grid.
-Then every square subset of the grid uniquely determines the position with respect to the whole grid.
+* [[streamer]] - stream images over network
 
-For example, to generate a chessboard pattern with 4 rows, 10 columns and overlay it with a circle pattern, where every 3x3 matrix is unique and rotation invariant, we can have the following pattern: 
+* [[consumer]] - receive images from [[streamer]] and process them
 
-`./draw_chessboard.py -r 4 -c 10 -p3`
-
-[[https://github.com/simonfojtu/cv-utils/wiki/chessboard.png|alt=chessboard]]
+* [[chessboard]] - drawing of a chessboard pattern with unique circles pattern
