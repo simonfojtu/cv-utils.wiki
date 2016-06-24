@@ -18,5 +18,7 @@ For example, to generate a chessboard pattern with 4 rows, 10 columns and overla
 
 # draw_circleboard.py
 Since it is simpler and more precise to detect circles than determine position of square corners, there is a script to generate circle board with white dots inside, similarly to the chessboard. Sample output is here:
+
 `./draw_circleboard.py -r 4 -c 10 -p3`
+
 [[https://github.com/simonfojtu/cv-utils/wiki/circleboard.png|alt=circleboard]]
